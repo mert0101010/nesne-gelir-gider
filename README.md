@@ -1,1 +1,6 @@
-# nesne-gelir-gider
+nesne-gelir-gider
+
+===
+
+gelir gider bilgilerini tutar.
+
